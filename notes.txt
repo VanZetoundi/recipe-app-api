@@ -1,0 +1,27 @@
+---- GIT
+Git est un logiciel de gestion de versions.
+Il permet de :
+* Sauvegarder l’historique de ton code
+* Travailler à plusieurs sans écraser le travail des autres
+* Revenir en arrière si tu fais une erreur
+* Synchroniser ton travail avec un dépôt en ligne (comme **GitHub**)
+
+Les commandes importantes
+
+git init : Initialiser un dépôt Git 
+git add . : Ajouter des fichiers à l’index**
+git commit -m "initial commit" : Sauvegarder dans l’historique
+git config --global user.email "elihuetoundi20@gmail.com" , git config --global user.name "Van Zetoundi" : Configurer ton identité
+git remote add origin https://github.com/VanZetoundi/recipe-app-api.git : Ajouter un dépôt distant**
+git branch -M main : Renommer la branche principale
+git push -u origin main ; Envoyer sur GitHub
+git push
+git status : Montre les fichiers modifiés, ajoutés, ou en attente d’être commités.
+git log : Voir l’historique
+git pull origin main : Mettre à jour ton projet avec GitHub
+git checkout -b nouvelle-branche : Créer une nouvelle branche
+git checkout nom-branche : Changer de branche
+git merge nom-branche : Fusionner une branche
+git branch -d nom-branche : Supprimer une branche
+git reset fichier.js : Annuler un fichier ajouté par erreur
+git checkout -- fichier.js : Annuler toutes les modifications d’un fichier
